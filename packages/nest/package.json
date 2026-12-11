@@ -2,7 +2,29 @@
   "name": "@pakiso/nest",
   "version": "1.0.3",
   "description": "NestJS integration for Pakiso — PakisoModule, decorators, discovery, and REST control-plane helpers.",
+  "keywords": [
+    "pakiso",
+    "nestjs",
+    "nest",
+    "workflow-engine",
+    "durable-execution",
+    "decorators",
+    "dependency-injection",
+    "rest-api",
+    "control-plane",
+    "orchestration",
+    "typescript"
+  ],
   "license": "MIT",
+  "homepage": "https://pakiso-dev.github.io/pakiso/",
+  "bugs": {
+    "url": "https://github.com/pakiso-dev/pakiso/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pakiso-dev/pakiso.git",
+    "directory": "packages/nest"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",

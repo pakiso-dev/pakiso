@@ -2,7 +2,27 @@
   "name": "@pakiso/cli",
   "version": "1.0.3",
   "description": "Developer CLI for Pakiso — schema bootstrapping (pakiso init) and local trace replay (pakiso replay/inspect).",
+  "keywords": [
+    "pakiso",
+    "cli",
+    "developer-tools",
+    "command-line",
+    "workflow",
+    "trace-replay",
+    "schema",
+    "scaffolding",
+    "typescript"
+  ],
   "license": "MIT",
+  "homepage": "https://pakiso-dev.github.io/pakiso/",
+  "bugs": {
+    "url": "https://github.com/pakiso-dev/pakiso/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pakiso-dev/pakiso.git",
+    "directory": "packages/cli"
+  },
   "type": "module",
   "bin": {
     "pakiso": "./dist/cli.js"

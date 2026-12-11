@@ -2,7 +2,33 @@
   "name": "@pakiso/core",
   "version": "1.0.3",
   "description": "Zero-dependency deterministic execution engine for Pakiso — BYOS storage contract, AsyncLocalStorage context, replay, and payload encryption.",
+  "keywords": [
+    "pakiso",
+    "durable-execution",
+    "workflow-engine",
+    "deterministic-replay",
+    "event-sourcing",
+    "state-machine",
+    "async-local-storage",
+    "byos",
+    "storage-adapter",
+    "audit-log",
+    "encryption",
+    "orchestration",
+    "saga",
+    "nodejs",
+    "typescript"
+  ],
   "license": "MIT",
+  "homepage": "https://pakiso-dev.github.io/pakiso/",
+  "bugs": {
+    "url": "https://github.com/pakiso-dev/pakiso/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pakiso-dev/pakiso.git",
+    "directory": "packages/core"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
