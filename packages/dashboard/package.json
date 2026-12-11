@@ -2,7 +2,28 @@
   "name": "@pakiso/dashboard",
   "version": "1.0.3",
   "description": "Embeddable NestJS dashboard for Pakiso — browse runs and view their full event journals from your live app.",
+  "keywords": [
+    "pakiso",
+    "nestjs",
+    "dashboard",
+    "observability",
+    "event-journal",
+    "workflow",
+    "react",
+    "embeddable",
+    "monitoring",
+    "typescript"
+  ],
   "license": "MIT",
+  "homepage": "https://pakiso-dev.github.io/pakiso/",
+  "bugs": {
+    "url": "https://github.com/pakiso-dev/pakiso/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pakiso-dev/pakiso.git",
+    "directory": "packages/dashboard"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
